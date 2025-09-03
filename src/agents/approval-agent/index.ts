@@ -1,3 +1,5 @@
+// Github repo: https://github.com/rblalock/ai-tinkerers-miami-sept-2025
+
 import type { AgentContext, AgentRequest, AgentResponse } from "@agentuity/sdk";
 import OpenAI from "openai";
 
